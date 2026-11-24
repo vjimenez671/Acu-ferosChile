@@ -57,7 +57,7 @@ export const Footer = () => {
               <li className="info-item"><i className="fas fa-globe-americas"></i> Todo el territorio</li>
               <li className="info-email">
                 <a href="mailto:contacto@acuiferoschile.cl">
-                  <i className="fas fa-envelope"></i> contacto@acuiferoschile.cl
+                  <i className="fas fa-envelope"></i> carriagada@acuiferoschile.com
                 </a>
               </li>
             </ul>

@@ -45,7 +45,7 @@ export default function Contact() {
               </div>
               <div className="text-body">
                 <strong>Correo Corporativo</strong>
-                <p>contacto@acuiferoschile.cl</p>
+                <p>carriagada@acuiferoschile.com</p>
               </div>
             </div>
 
